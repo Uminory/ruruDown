@@ -3,6 +3,44 @@
 All notable changes to ruruDown, newest first. Version numbers match the APK's
 `versionName`.
 
+## v1.0.6.1 — 2026-11-29
+
+- Unified export progress across media formats.
+- After an interrupted migration, choose to resume or keep files in the original folder.
+- Improved protection for original files when a migration is interrupted.
+- Improved batch exports when storage is low.
+- Reduced temporary storage for MKV exports to regular folders.
+
+<details><summary>简体中文</summary>
+
+- 统一了不同媒体格式的导出进度显示。
+- 批量迁移中断后，可继续迁移或将文件保留在原目录。
+- 迁移中断时更可靠地保留原文件。
+- 改善了空间紧张时的批量导出。
+- 减少了导出 MKV 到普通目录时的临时空间占用。
+
+</details>
+
+<details><summary>繁體中文</summary>
+
+- 統一了不同媒體格式的匯出進度顯示。
+- 批次移轉中斷後，可繼續移轉或將檔案保留在原資料夾。
+- 移轉中斷時更可靠地保留原始檔案。
+- 改善了儲存空間不足時的批次匯出。
+- 減少匯出 MKV 到一般目錄時的暫存空間用量。
+
+</details>
+
+<details><summary>日本語</summary>
+
+- メディア形式ごとの書き出し進捗表示を統一しました。
+- 中断した一括移行を再開するか、元のフォルダに残すかを選べます。
+- 移行が中断された際の元ファイルの保護を改善しました。
+- 空き容量が少ないときの一括書き出しを改善しました。
+- 通常のフォルダへの MKV 書き出しに必要な一時領域を削減しました。
+
+</details>
+
 ## v1.0.6 — 2026-11-24
 
 - Display more danmaku at once and optionally merge identical comments during playback or ASS export.
@@ -89,7 +127,7 @@ All notable changes to ruruDown, newest first. Version numbers match the APK's
 
 </details>
 
-## v1.0.5
+## v1.0.5 — 2026-11-21
 
 - Added a local media library for browsing and managing exports.
 - Added ASS styles and MKV export with selectable video, audio, subtitle and danmaku tracks.
