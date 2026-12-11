@@ -3,6 +3,32 @@
 All notable changes to ruruDown, newest first. Version numbers match the APK's
 `versionName`.
 
+## v1.0.6.2 — 2026-12-11
+
+- Improved large media libraries and dense ASS playback.
+- Improved subtitle matching and export reliability.
+
+<details><summary>简体中文</summary>
+
+- 优化了大型媒体库和高密度 ASS 弹幕播放。
+- 改善了字幕匹配和导出的可靠性。
+
+</details>
+
+<details><summary>繁體中文</summary>
+
+- 改善大型媒體庫及高密度 ASS 彈幕的播放效能。
+- 提升字幕配對及匯出的可靠性。
+
+</details>
+
+<details><summary>日本語</summary>
+
+- 大規模なメディアライブラリと高密度な ASS 弾幕の処理を改善しました。
+- 字幕の関連付けと書き出しの信頼性を改善しました。
+
+</details>
+
 ## v1.0.6.1 — 2026-11-29
 
 - Unified export progress across media formats.
